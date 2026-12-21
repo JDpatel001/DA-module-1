@@ -1,6 +1,4 @@
-# DA-module-1
-
-Introduction to Data Analytics
+# Data Analytics Module 1 - Introduction to Data Analytics Assignment
 
 ## Topics covered
 -
