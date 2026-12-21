@@ -1,4 +1,4 @@
-Introduction to Data Analytics Assignment
+Introduction to Data Analytics 
 
 ## Topics covered
 -
